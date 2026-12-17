@@ -14,16 +14,16 @@ A full-stack web application for creating, discovering, and managing campus and 
 ## Screenshots
 
 ### Homepage & Recommended Events
-![Homepage and Recommended Events](docs/home-events.jpg)
+![Homepage and Recommended Events](docs/home-events.jpeg)
 
 ### My Events (`Event/Myevent`)
-![My Events](docs/my-events.jpg)
+![My Events](docs/my-events.jpeg)
 
 ### Manage Participants & Waiting List (`Event/Manage`)
-![Manage Event](docs/manage-event.jpg)
+![Manage Event](docs/manage-event.jpeg)
 
 ### Create Event Form & Preview (`Event/Create`)
-![Create Event](docs/create-event.jpg)
+![Create Event](docs/create-event.jpeg)
 
 ## My Role & Contributions
 
