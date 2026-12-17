@@ -11,6 +11,20 @@ A full-stack web application for creating, discovering, and managing campus and 
 * **In-App Notifications & Peer Reviews:** `NotificationService` alerts users on joins, cancellations, updates, promotions, and reviews; includes post-event star ratings.
 * **Cloud Image Upload:** Supports uploading event covers and profile avatars via the ImgBB REST API.
 
+## Screenshots
+
+### Homepage & Recommended Events
+![Homepage and Recommended Events](docs/home-events.jpg)
+
+### My Events (`Event/Myevent`)
+![My Events](docs/my-events.jpg)
+
+### Manage Participants & Waiting List (`Event/Manage`)
+![Manage Event](docs/manage-event.jpg)
+
+### Create Event Form & Preview (`Event/Create`)
+![Create Event](docs/create-event.jpg)
+
 ## My Role & Contributions
 
 * **Event Module (`Controllers/EventController.cs`):** Built the core backend logic for the event lifecycle (create, edit, delete, join/cancel), capacity and waiting-list management, and status updates.
@@ -46,6 +60,7 @@ A full-stack web application for creating, discovering, and managing campus and 
 
 ## Repository Structure
 
+* `docs/` — UI screenshots displayed in this README
 * `Controllers/` — `AccountController`, `EventController`, `HomeController`, `NotificationController`, `ProfileController`, `ReviewController`
 * `Models/` — Domain models & view models (`User`, `Event`, `EventParticipation`, `Notification`, `Review`, etc.)
 * `Data/` — `ApplicationDbContext` and `MockDB`
